@@ -1,0 +1,37 @@
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# ---- Virtual env ----
+venv/
+.env/
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+
+# ---- Streamlit cache ----
+.streamlit/
+
+# ---- OS junk ----
+.DS_Store
+Thumbs.db
+
+# ---- Large datasets (viktigt) ----
+data/
+datasets/
+*.zip
+*.tar
+
+# ---- Kaggle cache ----
+.kaggle/
+.cache/
+
+# ---- Model checkpoints (under träning) ----
+*.h5
+*.ckpt
+
+# ---- Logs ----
+logs/
